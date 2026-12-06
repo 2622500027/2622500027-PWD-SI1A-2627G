@@ -7,3 +7,4 @@ memasukan data awal ke tabel kontak
 menentuan pengaturan ekspor basis ddata
 mengekspor basis data ke berkas SQL
 memeriksa keelengkapan berkas ekspor SQL
+menyalin artefak pertemuan 9 ke pertemuan 10
