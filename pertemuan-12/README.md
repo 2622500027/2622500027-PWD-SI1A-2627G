@@ -5,3 +5,4 @@ mengaktifkan session pada halaman utama P12
 menambahkan pemeriksaan metode POST pada P12
 mengambil dan menormalisasikan data formulir 
 menerapkan validasi sisi pladen pada formulir P12
+mengolah dan memvalidasi  pilihan chekbox P12
