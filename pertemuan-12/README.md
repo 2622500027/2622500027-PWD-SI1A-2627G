@@ -8,3 +8,4 @@ menerapkan validasi sisi pladen pada formulir P12
 mengolah dan memvalidasi  pilihan chekbox P12
 menguji validasi dan normalisasi data formulir P12
 Menentukan kueri INSERT data kontak P12
+menyiapkan statement INSERT menggunakan msqli_prepare
