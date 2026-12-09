@@ -12,3 +12,4 @@ menyiapkan statement INSERT menggunakan msqli_prepare
 mengikat parameter kueri INSERT menggunakan MysQLi
 menjalankan kueri INSERT menggunakan MysQLi
 menutup statement setela proses INSERT P12
+menguji penyimpanan data dan penanganan INSERT P12
