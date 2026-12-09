@@ -11,5 +11,6 @@ Menentukan kueri INSERT data kontak P12
 menyiapkan statement INSERT menggunakan msqli_prepare
 mengikat parameter kueri INSERT menggunakan MysQLi
 menjalankan kueri INSERT menggunakan MysQLi
-menutup statement setela proses INSERT P12
+menutup statement setelah proses INSERT P12
 menguji penyimpanan data dan penanganan INSERT P12
+Menerapkan PRG message dan old input P12
