@@ -3,4 +3,4 @@ menentukan parameter koneksi basis data P11
 memeriksa kesiapan basis data dan kontak tabel p11
 menentukan parameter koneksi basis data p11
 mengatur pelaporan mysqli pertemuan-11
-mengimplementasiksan koneksi PHP-Mysql menggunakan MySQLi
+menguji koneksi dari php ke MySQL dengan file sementara  Bernama uji_koneksi.php
