@@ -5,4 +5,4 @@ Menambahkan dan validasi id melalui get.
 menambahkan penerimaan dan validasi id melalui get. 
 mengambil satu record menggunakan mysqli prepared statement P13.
 menentukan sumber nilai formulir tambah dan edit P13
-menyiapkan data minat untuk prefil checkbox P13 
+menampilkan nilai awal input dan textarea formulir eddit P13.
