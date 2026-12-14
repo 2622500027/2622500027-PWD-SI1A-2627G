@@ -30,3 +30,36 @@ $pesanEdit = "ID data tidak valid.";
 <?php if (isset($_GET["id"])): ?>
 <p><?= bersihkan($pesanEdit); ?></p>
 <?php endif; ?>       
+// P13:Menerima dan memvalidasi ID record melalui GET
+$pesanEdit = "";
+$dataEdit = null;
+if (isset($_GET["id"])) {
+// Mewmastikan parameter ID berupa teks.
+$idInput = is_string($_GET["id"]) ? trim($_GET["id"]) : "";
+}
+// Memvalidasi ID sebagai bilangan bulat positif
+$idValid = filter_var(
+$idInput,
+FILTER_VALIDATE_INT,
+["options" => ["min_range" => 1]]
+);
+if ($idValid === false) {
+$pesanEdit = "ID data tidak valid.";
+} else {
+// proses pengambilan satu record berdasarkan ID.
+}
+<?php if (isset($_GET["id"])): ?>
+<p><?= bersihkan($pesanEdit); ?></p>
+<?php endif; ?>
+if ($idValid === false) {
+$pesanEdit = "ID data tidak valid.";
+} else {
+// proses pengambilan satu record berdasarkan iD.
+}
+// P13: Mengambil satu record berupa ID.
+$sqlEdit = "SELECT * FROM tbl_kontak_nim WHERE id = ?";
+$stmtEdit = mysqli_prepare($koneksi, $sqlEdit);
+if (!$stmtEdit) {
+$pesanEdit = "Kueri pengambilan data gagal disiapkan.";
+} else {
+    
