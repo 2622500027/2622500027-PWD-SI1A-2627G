@@ -1,1 +1,5 @@
-# Pertemuan-13
+menyiapkan direktori dan lingkungan pengembangan pertemuan-13.
+memeriksa kesiapan basis data dan tabel komtak P13.
+menambahan tautan edit data pada kontak P13.
+Menambahkan dan validasi id melalui get.
+menambahkan penerimaan dan validasi id melalui get. 
