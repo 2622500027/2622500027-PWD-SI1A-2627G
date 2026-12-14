@@ -4,3 +4,4 @@ menambahan tautan edit data pada kontak P13.
 Menambahkan dan validasi id melalui get.
 menambahkan penerimaan dan validasi id melalui get. 
 mengambil satu record menggunakan mysqli prepared statement P13.
+menentukan sumber nilai formulir tambah dan edit P13
