@@ -56,7 +56,7 @@ Hasil pemeriksaan layanan:
 
 Apache: Berjalan
 MySQL: Berjalan
-Alamat aplikasi P14: http://localhost/2622500033-PWD-SI1A-26270/pertemuan-14/
+Alamat aplikasi P14: http://localhost/pwb/2627g/SI1A/2622500027-PWD-SI1A-2627G/pertemuan-14/
 
 Hasil pengujian aplikasi:
 
@@ -70,8 +70,8 @@ Status pemeriksaan: Berhasil
 Catatan kendala: "Tidak ada".
 
 B.3 Pemeriksaan Basis Data dan Tabel Kontak
-Nama basis data: db_pwd_2622500033
-Nama tabel: tbl_kontak__2622500033
+Nama basis data: db_pwd_2622500027
+Nama tabel: tbl_kontak__2622500027
 Atribut primary key: id
 Tipe data id: INT - AUTO_INCREMENT: Ya
 Jumlah record saat pemeriksaan:9
